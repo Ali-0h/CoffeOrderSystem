@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="checkout-page">
+
+<header class="menu-header">
+  <div class="brand">
+    <span class="logo">☕</span>
+    <span class="title">Cozy Corner Café</span>
+  </div>
+</header>
+
+<main class="checkout-container">
+
+  <h1>Checkout</h1>
+
+  <div class="checkout-card">
+
+    <div class="checkout-form">
+      <label>
+        Full Name
+        <input id="name" placeholder="John Doe">
+      </label>
+
+      <label>
+        Phone Number
+        <input id="phone" placeholder="+63 9XX XXX XXXX">
+      </label>
+
+      <label>
+        Email Address
+        <input id="email" placeholder="you@email.com">
+      </label>
+    </div>
+
+    <div class="checkout-summary">
+      <h3>Order Summary</h3>
+      <div class="summary-row">
+        <span>Total</span>
+        <strong>$<span id="total">0</span></strong>
+      </div>
+    </div>
+
+    <button class="place-order-btn" onclick="placeOrder()">
+      Place Order
+    </button>
+
+  </div>
+
+</main>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

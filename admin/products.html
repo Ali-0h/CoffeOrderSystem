@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Products</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="admin-page">
+
+<header class="menu-header">
+  <span class="title">Admin – Products</span>
+</header>
+
+<main class="admin-container">
+  <button class="add-product-btn">+ Add Product</button>
+
+  <div class="admin-grid" id="adminProducts"></div>
+</main>
+
+<script src="../assets/js/main.js"></script>
+
+<!-- Add/Edit Product Modal -->
+<div class="modal" id="productModal">
+  <div class="modal-content">
+    <h2 id="modalTitle">Add Product</h2>
+
+    <input type="hidden" id="productId">
+
+    <label>
+      Product Name
+      <input id="productName">
+    </label>
+
+    <label>
+      Price
+      <input id="productPrice" type="number">
+    </label>
+
+    <label>
+      Category
+      <select id="productCategory"></select>
+    </label>
+
+    <label>
+      Image Filename
+      <input id="productImage" placeholder="latte.jpg">
+    </label>
+
+    <div class="modal-actions">
+      <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+      <button class="save-btn" onclick="saveProduct()">Save</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

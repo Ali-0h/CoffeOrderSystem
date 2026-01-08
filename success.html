@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Order Success</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<h1>Order Placed Successfully!</h1>
+<p id="orderId"></p>
+
+<button onclick="location.href='menu.html'">Start New Order</button>
+
+<script>
+document.getElementById("orderId").innerText =
+  "Order ID: " + localStorage.getItem("order_id");
+</script>
+
+</body>
+</html>

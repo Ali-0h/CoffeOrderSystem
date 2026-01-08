@@ -1,0 +1,511 @@
+/* Color palette from Figma */
+:root {
+	--bg-main: #FFF7ED;
+	--bg-card: #FFFBF5;
+	--brown-dark: #7C2D12;
+	--brown: #92400E;
+	--brown-light: #B45309;
+	--accent: #F59E0B;
+	--text-dark: #78350F;
+	--radius-lg: 18px;
+	--radius-full: 999px;
+}
+
+body {
+	font-family: Inter, Arial, sans-serif;
+	background: var(--bg-main);
+	margin: 0;
+}
+
+.logo {
+	font-size: 60px;
+	background: var(--brown);
+	color: #fff;
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	margin: auto;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.landing .center {
+	margin-top: 20vh;
+}
+/* MODAL */
+.modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.4);
+	display: none;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+
+.modal-content {
+	background: var(--bg-card);
+	width: 100%;
+	max-width: 420px;
+	padding: 24px;
+	border-radius: var(--radius-lg);
+	box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.modal-content h2 {
+	margin-top: 0;
+	color: var(--text-dark);
+}
+
+.modal-content label {
+	display: block;
+	font-size: 13px;
+	color: var(--brown-light);
+	margin-bottom: 14px;
+}
+
+.modal-content input,
+.modal-content select {
+	width: 100%;
+	margin-top: 6px;
+	padding: 12px;
+	border-radius: 12px;
+	border: 1px solid #f3e8d3;
+	font-size: 14px;
+}
+
+.modal-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 12px;
+	margin-top: 20px;
+}
+
+.cancel-btn {
+	background: #e5e7eb;
+	color: #374151;
+	border: none;
+	padding: 10px 18px;
+	border-radius: var(--radius-full);
+	cursor: pointer;
+}
+
+.save-btn {
+	background: var(--brown);
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	border-radius: var(--radius-full);
+	cursor: pointer;
+}
+body.checkout-page {
+	background: var(--bg-main);
+	margin: 0;
+	font-family: Inter, Arial, sans-serif;
+}
+
+.checkout-container {
+	padding: 32px 16px;
+	display: flex;
+	justify-content: center;
+}
+
+.checkout-container h1 {
+	text-align: center;
+	color: var(--text-dark);
+	margin-bottom: 24px;
+}
+
+.checkout-card {
+	background: var(--bg-card);
+	width: 100%;
+	max-width: 420px;
+	padding: 24px;
+	border-radius: var(--radius-lg);
+	box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+.checkout-form label {
+	display: block;
+	font-size: 13px;
+	color: var(--brown-light);
+	margin-bottom: 14px;
+}
+
+.checkout-form input {
+	width: 100%;
+	margin-top: 6px;
+	padding: 12px 14px;
+	border-radius: 12px;
+	border: 1px solid #f3e8d3;
+	font-size: 14px;
+	outline: none;
+}
+
+.checkout-form input:focus {
+	border-color: var(--accent);
+}
+
+/* SUMMARY */
+.checkout-summary {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid #f3e8d3;
+}
+
+.checkout-summary h3 {
+	margin: 0 0 12px;
+	font-size: 15px;
+	color: var(--text-dark);
+}
+
+.summary-row {
+	display: flex;
+	justify-content: space-between;
+	font-size: 16px;
+	color: var(--text-dark);
+}
+
+/* BUTTON */
+.place-order-btn {
+	margin-top: 24px;
+	width: 100%;
+	padding: 14px;
+	background: var(--brown);
+	color: white;
+	border: none;
+	border-radius: var(--radius-full);
+	font-size: 16px;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.place-order-btn:hover {
+	background: var(--brown-dark);
+}
+.category-tabs {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 32px;
+	overflow-x: auto;
+}
+
+.category-tab {
+	padding: 10px 20px;
+	border-radius: 999px;
+	background: #fde68a;
+	color: var(--brown-dark);
+	font-size: 14px;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: all 0.2s ease;
+}
+
+.category-tab.active {
+	background: var(--brown);
+	color: white;
+}
+
+.category-tab:hover {
+	background: var(--brown-light);
+	color: white;
+}
+body.cart-page {
+	background: var(--bg-main);
+	margin: 0;
+	font-family: Inter, Arial, sans-serif;
+}
+
+.cart-container {
+	max-width: 600px;
+	margin: 0 auto;
+	padding: 32px 16px;
+}
+
+.cart-container h1 {
+	color: var(--text-dark);
+	margin-bottom: 24px;
+}
+
+/* Cart item */
+.cart-item {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	background: var(--bg-card);
+	padding: 14px;
+	border-radius: var(--radius-lg);
+	box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+	margin-bottom: 16px;
+}
+
+.cart-item img {
+	width: 64px;
+	height: 64px;
+	border-radius: 12px;
+	object-fit: cover;
+}
+
+.cart-item .info {
+	flex: 1;
+}
+
+.cart-item .info h3 {
+	margin: 0;
+	font-size: 15px;
+	color: var(--text-dark);
+}
+
+.cart-item .info span {
+	color: var(--brown-light);
+	font-size: 13px;
+}
+
+/* Quantity */
+.qty {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.qty button {
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	border: none;
+	background: var(--brown);
+	color: white;
+	cursor: pointer;
+}
+
+/* Summary */
+.cart-summary {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 24px;
+	font-size: 18px;
+	color: var(--text-dark);
+}
+
+.checkout-btn {
+	width: 100%;
+	margin-top: 24px;
+	background: var(--brown);
+	color: white;
+	border: none;
+	padding: 14px;
+	border-radius: var(--radius-full);
+	font-size: 16px;
+	cursor: pointer;
+}
+
+body.admin-page {
+	background: var(--bg-main);
+	margin: 0;
+	font-family: Inter, Arial, sans-serif;
+}
+
+.admin-container {
+	padding: 32px;
+	max-width: 1000px;
+	margin: auto;
+}
+
+.add-product-btn {
+	background: var(--brown);
+	color: white;
+	border: none;
+	padding: 10px 22px;
+	border-radius: var(--radius-full);
+	margin-bottom: 24px;
+	cursor: pointer;
+}
+
+/* Admin cards */
+.admin-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 20px;
+}
+
+.admin-card {
+	display: flex;
+	gap: 14px;
+	background: var(--bg-card);
+	padding: 14px;
+	border-radius: var(--radius-lg);
+	box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.admin-card img {
+	width: 64px;
+	height: 64px;
+	border-radius: 12px;
+	object-fit: cover;
+}
+
+.admin-card .info {
+	flex: 1;
+}
+
+.admin-card h3 {
+	margin: 0;
+	font-size: 15px;
+	color: var(--text-dark);
+}
+
+.admin-card span {
+	font-size: 13px;
+	color: var(--brown-light);
+}
+
+.admin-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.admin-actions button {
+	border: none;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	cursor: pointer;
+}
+
+.edit-btn {
+	background: var(--accent);
+	color: white;
+}
+
+.delete-btn {
+	background: #dc2626;
+	color: white;
+}
+:root {
+	--bg-main: #FFF7ED;
+	--bg-card: #FFFBF5;
+	--brown-dark: #7C2D12;
+	--brown: #92400E;
+	--brown-light: #B45309;
+	--accent: #F59E0B;
+	--text-dark: #78350F;
+	--radius-lg: 18px;
+	--radius-full: 999px;
+}
+
+body.menu-page {
+	margin: 0;
+	font-family: Inter, Arial, sans-serif;
+	background: var(--bg-main);
+}
+
+.menu-header {
+	height: 72px;
+	padding: 0 32px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: transparent;
+}
+.menu-header .brand {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+.menu-header .logo {
+	background: var(--brown);
+	color: white;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 20px;
+}
+.menu-header .title {
+	font-weight: 600;
+	color: var(--text-dark);
+	font-size: 18px;
+}
+.cart-btn {
+	background: var(--brown);
+	color: white;
+	border: none;
+	padding: 10px 22px;
+	border-radius: var(--radius-full);
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.menu-container {
+	padding: 32px;
+}
+.menu-container h1 {
+	color: var(--text-dark);
+	margin-bottom: 24px;
+	font-size: 24px;
+}
+
+.menu-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 28px;
+	max-width: 1200px;
+	margin: auto;
+}
+
+.card {
+	background: var(--bg-card);
+	border-radius: var(--radius-lg);
+	padding: 16px;
+	box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+	display: flex;
+	flex-direction: column;
+}
+.card img {
+	width: 100%;
+	height: 160px;
+	object-fit: cover;
+	border-radius: 14px;
+}
+.card h3 {
+	margin: 14px 0 4px;
+	color: var(--text-dark);
+	font-size: 16px;
+}
+.card p {
+	margin: 0;
+	font-size: 13px;
+	color: var(--brown-light);
+}
+.card .price {
+	margin-top: auto;
+	font-size: 18px;
+	font-weight: 600;
+	color: var(--brown-dark);
+}
+.add-btn {
+	margin-top: 12px;
+	align-self: flex-end;
+	background: var(--brown);
+	color: white;
+	border: none;
+	padding: 8px 20px;
+	border-radius: var(--radius-full);
+	font-size: 14px;
+	cursor: pointer;
+}
+
+@media (max-width: 768px) {
+	.menu-container {
+		padding: 16px;
+	}
+	.menu-header {
+		padding: 0 16px;
+	}
+}
+/* Removed legacy/duplicate rules. Only pixel-perfect, Figma-matching styles remain. */
